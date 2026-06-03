@@ -1,0 +1,45 @@
+.topnav {
+  height: 44px;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--hairline);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.topnav__progress {
+  height: 2px;
+  background: var(--hairline);
+}
+
+.topnav__progress-fill {
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.topnav__content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  color: var(--muted);
+  flex: 1;
+}
+
+.topnav__track {
+  text-transform: capitalize;
+}
+
+.topnav__sep {
+  opacity: 0.3;
+}
+
+.topnav__lesson {
+  color: var(--ink);
+  font-weight: 600;
+}
